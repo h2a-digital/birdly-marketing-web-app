@@ -3,32 +3,31 @@
 import { site } from '@/content/site';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { useState, useMemo } from 'react';
-import { ContactSchema } from '@/lib/validations';
+import { useState } from 'react';
 import SupportPresenter from './Support.presenter';
-import type { SupportFormVM } from './Support.model';
+import type { SupportFormState } from './Support.model';
 
 export function Support() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     message: '',
+    hp: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const presenter = new SupportPresenter();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
     setIsSubmitting(true);
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    const ok = await presenter.submitForm(formData as SupportFormState);
 
     setIsSubmitting(false);
-    setIsSubmitted(true);
-    setFormData({ name: '', email: '', message: '' });
-
-    setTimeout(() => setIsSubmitted(false), 5000);
+    if (ok) {
+      setFormData({ name: '', email: '', message: '', hp: '' });
+    }
   };
 
   return (
@@ -97,6 +96,16 @@ export function Support() {
                 />
               </div>
 
+              <input
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                className="hidden"
+                aria-hidden="true"
+                value={formData.hp}
+                onChange={(e) => setFormData({ ...formData, hp: e.target.value })}
+              />
+
               <button
                 type="submit"
                 disabled={isSubmitting}
@@ -104,16 +113,6 @@ export function Support() {
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </button>
-
-              {isSubmitted && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className="text-center font-semibold text-[#34C759]"
-                >
-                  ✓ Message sent successfully! We&apos;ll get back to you soon.
-                </motion.div>
-              )}
             </form>
 
             <div className="mt-8 border-t border-gray-300 pt-8">
