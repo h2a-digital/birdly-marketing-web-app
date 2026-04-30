@@ -1,44 +1,44 @@
 export const features = [
   {
     icon: '📸',
-    title: 'Easy Photo Upload',
+    title: 'Upload or Snap',
     description:
-      'Simply upload clear photos of both parents. Our AI works best with front-facing portraits with good lighting.',
+      'Upload a bird photo from your gallery or take a new one directly in the app.',
   },
   {
-    icon: '⚖️',
-    title: 'Adjustable Influence',
+    icon: '🧠',
+    title: 'AI Bird Matching',
     description:
-      "Fine-tune which parent's features are more prominent. Slide to find the perfect blend of both parents.",
+      'Get likely bird matches in seconds with fast, photo-based AI identification.',
   },
   {
-    icon: '👶',
-    title: 'Gender & Age Selection',
+    icon: '🕊️',
+    title: 'Species Details',
     description:
-      "Choose the baby's gender, select the baby age before generation, or let our AI surprise you with the most likely outcome.",
+      'See helpful species information including appearance, habitat, and behavior.',
   },
   {
-    icon: '🧬',
-    title: 'Looks-Like Estimator',
+    icon: '💡',
+    title: 'Facts & Insights',
     description:
-      'Estimate what percentage a baby looks like each parent with a simple side-by-side resemblance breakdown.',
+      'Learn interesting facts and practical birdwatching insights for every identification.',
   },
   {
-    icon: '🎂',
-    title: 'Age Guess',
+    icon: '🗂️',
+    title: 'Discovery History',
     description:
-      "Upload a photo and let GenKid estimate a person's age in seconds.",
+      'Save your identifications to a history-style collection and revisit them anytime.',
   },
   {
-    icon: '🖼️',
-    title: 'Baby Room Gallery',
+    icon: '🔎',
+    title: 'Result Detail View',
     description:
-      'Save all your generated portraits in a private gallery. Download, share, or regenerate anytime you want.',
+      'Open each result to view the bird name, description, facts, and rich metadata.',
   },
   {
     icon: '⚡',
     title: 'Lightning Fast',
     description:
-      'Get your baby portrait in under 30 seconds. No waiting, no complex setup—just instant results.',
+      'From photo to bird match in seconds with a clean, simple workflow.',
   },
 ];

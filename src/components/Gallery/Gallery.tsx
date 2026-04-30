@@ -21,7 +21,7 @@ export function Gallery() {
             A Look Inside the App
           </h2>
           <p className="mx-auto max-w-2xl text-xl text-gray-600">
-            Preview the flow from upload to your saved Baby Room results.
+            Preview Birdly from identification to saved discoveries.
           </p>
         </motion.div>
 
@@ -93,7 +93,7 @@ export function Gallery() {
                 type="button"
                 className={`transition-all ${
                   selectedIndex === index
-                    ? 'h-3 w-8 rounded-full bg-black'
+                    ? 'h-3 w-8 rounded-full bg-[#2F8A5A]'
                     : 'h-3 w-3 rounded-full bg-gray-300 hover:bg-gray-400'
                 }`}
                 aria-label={`View image ${index + 1}`}

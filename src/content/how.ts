@@ -1,26 +1,26 @@
 export const how = [
   {
     number: 1,
-    title: 'Upload Photos',
+    title: 'Add a Bird Photo',
     description:
-      'Add clear, front-facing photos of both parents. The better the photos, the better your results.',
+      'Upload from your camera roll or take a new picture of the bird on the spot.',
   },
   {
     number: 2,
-    title: 'Adjust Settings',
+    title: 'Run AI Analysis',
     description:
-      "Set parent influence levels, choose the baby's gender, and select the baby age before generation.",
+      'Birdly analyzes visual traits from your photo and generates likely species matches.',
   },
   {
     number: 3,
-    title: 'Generate Portrait',
+    title: 'Review Bird Matches',
     description:
-      'Our AI creates a realistic baby portrait in seconds, blending features from both parents naturally.',
+      'Get fast candidate results with species details, facts, and birdwatching insights.',
   },
   {
     number: 4,
-    title: 'Save & Share',
+    title: 'Save to History',
     description:
-      'Store unlimited portraits in your Baby Room. Download, share with family, or generate variations.',
+      'Keep discoveries in your history and open detail screens with name, description, facts, and metadata.',
   },
 ];

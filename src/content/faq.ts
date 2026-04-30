@@ -1,19 +1,19 @@
 export const faq = [
   {
-    q: 'What does GenKid cost?',
-    a: 'Pricing varies by plan and is shown in the app before you start a generation.',
+    q: 'What does Birdly cost?',
+    a: 'Pricing varies by plan and is shown in the app before you start identifying birds.',
   },
   {
     q: 'What kind of photos work best?',
-    a: 'Clear, front-facing photos in good light produce the most accurate results.',
+    a: 'Clear bird photos with good lighting and visible shape, beak, and plumage produce the best matches.',
   },
   {
-    q: 'Do you store my parent photos?',
-    a: 'Photos are processed temporarily to generate your result and saved only with your Baby Room history.',
+    q: 'Do you store my bird photos?',
+    a: 'Photos are processed temporarily for identification and saved only with your bird collection history.',
   },
   {
-    q: 'Can I choose a gender?',
-    a: 'Yes. Select “surprise me,” “boy,” or “girl” before generating.',
+    q: 'How fast are bird identifications?',
+    a: 'Most identifications are returned in seconds, depending on photo quality and connection speed.',
   },
   { q: 'How do I get support?', a: 'Write to support@h2adigital.com.' },
 ];

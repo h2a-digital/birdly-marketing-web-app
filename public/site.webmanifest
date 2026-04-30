@@ -1,6 +1,6 @@
 {
-  "name": "GenKid",
-  "short_name": "GenKid",
+  "name": "Birdly",
+  "short_name": "Birdly",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#583E00",
-  "background_color": "#583E00",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
   "display": "standalone"
 }

@@ -100,8 +100,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Influence Slider</h3>
-                  <p className="text-sm text-gray-600">Tune Parent A vs Parent B</p>
+                  <h3 className="font-semibold text-gray-900">Upload or Snap</h3>
+                  <p className="text-sm text-gray-600">Use camera or gallery instantly</p>
                 </div>
               </div>
 
@@ -122,8 +122,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Gender Choice</h3>
-                  <p className="text-sm text-gray-600">Surprise, boy, or girl</p>
+                  <h3 className="font-semibold text-gray-900">AI Bird Matches</h3>
+                  <p className="text-sm text-gray-600">Likely species in seconds</p>
                 </div>
               </div>
 
@@ -144,8 +144,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Baby Room</h3>
-                  <p className="text-sm text-gray-600">Save and revisit results</p>
+                  <h3 className="font-semibold text-gray-900">Saved History</h3>
+                  <p className="text-sm text-gray-600">Revisit every discovery</p>
                 </div>
               </div>
             </div>
@@ -176,7 +176,7 @@ export default function DownloadPage() {
               Download {site.app.name}
             </h1>
             <p className="mb-8 text-lg text-gray-600">
-              Generate a baby portrait from two parent photos.
+              Identify birds from photos in seconds.
             </p>
 
             <div className="mb-8 flex justify-center">
@@ -202,8 +202,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Influence Slider</h3>
-                  <p className="text-sm text-gray-600">Tune Parent A vs Parent B</p>
+                  <h3 className="font-semibold text-gray-900">Upload or Snap</h3>
+                  <p className="text-sm text-gray-600">Use camera or gallery instantly</p>
                 </div>
               </div>
 
@@ -224,8 +224,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Gender Choice</h3>
-                  <p className="text-sm text-gray-600">Surprise, boy, or girl</p>
+                  <h3 className="font-semibold text-gray-900">AI Bird Matches</h3>
+                  <p className="text-sm text-gray-600">Likely species in seconds</p>
                 </div>
               </div>
 
@@ -246,8 +246,8 @@ export default function DownloadPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">Baby Room</h3>
-                  <p className="text-sm text-gray-600">Save and revisit results</p>
+                  <h3 className="font-semibold text-gray-900">Saved History</h3>
+                  <p className="text-sm text-gray-600">Revisit every discovery</p>
                 </div>
               </div>
             </div>

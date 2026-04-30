@@ -17,18 +17,18 @@ export const metadata: Metadata = {
     template: `%s | ${site.app.name}`,
   },
   description:
-    'Upload two parent photos, set influence, gender, and baby age, then generate a realistic baby portrait saved to your Baby Room.',
+    'Upload or take a bird photo and get fast AI-powered bird identification with species details, facts, and saved discovery history.',
   keywords: [
-    'baby generator',
-    'ai baby photo',
-    'parent photo upload',
-    'baby portrait',
-    'influence slider',
-    'baby room gallery',
-    'inherited features',
-    'family app',
-    'ai portrait',
-    'GenKid',
+    'bird identifier app',
+    'ai bird identification',
+    'identify birds from photos',
+    'bird species finder',
+    'birdwatching app',
+    'bird facts',
+    'bird recognition',
+    'photo bird matcher',
+    'bird discovery history',
+    'Birdly',
   ],
   authors: [{ name: site.company.name, url: 'https://h2adigital.com' }],
   creator: site.company.name,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     url: env.SITE_URL,
     title: `${site.app.name} - ${site.app.tagline}`,
     description:
-      'Generate a baby portrait from two parent photos, choose baby age, and explore looks-like and age-guess tools.',
+      'Identify birds from photos in seconds. Get likely matches, species details, bird facts, and a saved history of discoveries.',
     siteName: site.app.name,
     images: [
       {
@@ -54,11 +54,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@genkid',
+    site: '@birdlyapp',
     creator: '@hakim98bologna',
     title: `${site.app.name} - ${site.app.tagline}`,
     description:
-      'Create a realistic baby portrait from two parent photos, choose baby age, and try looks-like and age-guess tools.',
+      'Upload a bird photo, get fast AI matches, and explore detailed species info and birdwatching insights.',
     images: ['/images/icon.png'],
   },
   robots: {
@@ -76,10 +76,9 @@ export const metadata: Metadata = {
     google: 'y9xUcPL8jCrDt5sfUnOKnqs3J-4APi3Iw7f4JQbCJGE',
   },
   icons: [
-    { rel: 'icon', url: '/favicon.ico', sizes: 'any' },
-    { rel: 'icon', url: '/icon0.svg', type: 'image/svg+xml' },
+    { rel: 'icon', url: '/images/icon.png', type: 'image/png', sizes: '512x512' },
     { rel: 'icon', url: '/icon1.png', type: 'image/png', sizes: '32x32' },
-    { rel: 'apple-touch-icon', url: '/apple-icon.png', sizes: '180x180' },
+    { rel: 'apple-touch-icon', url: '/images/icon.png', sizes: '180x180' },
   ],
   manifest: '/site.webmanifest',
 };

@@ -2,11 +2,11 @@ export const founder = {
   name: 'Hakim',
   title: 'Founder',
   portrait: '/images/profile-photo.jpg',
-  intro: 'Hey 👋 I am Hakim, the builder behind GenKid.',
+  intro: 'Hey 👋 I am Hakim, the builder behind Birdly.',
   paragraphs: [
-    'The idea came from couples who wanted a tasteful, realistic way to imagine their future family without gimmicks.',
-    'We built GenKid to keep the process simple: upload two parent photos, tune influence, pick a gender, and generate a portrait you can save.',
-    'Every result lives in your Baby Room with a short summary and inherited-feature highlights so the story feels personal.',
+    'Birdly started from a simple goal: make bird identification instant and genuinely useful in real-world birdwatching.',
+    'We designed the app to be frictionless: upload or take a photo, get likely bird matches, and learn something valuable right away.',
+    'Every identification will be saved to your history, then opened later for the bird name, facts, description, and metadata.',
   ],
   ps: 'If you have ideas or feedback, I read every message at support@h2adigital.com.',
   links: {

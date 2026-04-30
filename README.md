@@ -1,6 +1,6 @@
-# GenKid Marketing Website
+# Birdly Marketing Website
 
-> A modern, responsive marketing website for the GenKid AI baby photo app.
+> A modern, responsive marketing website for the Birdly AI bird identifier app.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.0-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)
@@ -20,7 +20,7 @@
 
 ## 🎯 Overview
 
-GenKid Marketing Website is a high-performance, SEO-optimized marketing site built with Next.js 16 and the App Router. It showcases the GenKid mobile app - an AI-powered experience that generates a realistic baby portrait from two parent photos.
+Birdly Marketing Website is a high-performance, SEO-optimized marketing site built with Next.js 16 and the App Router. It showcases the Birdly mobile app - an AI-powered experience that identifies birds from photos in seconds.
 
 **Live Site:** [https://genkid.h2adigital.com](https://genkid.h2adigital.com)
 
@@ -72,9 +72,9 @@ GenKid Marketing Website is a high-performance, SEO-optimized marketing site bui
 ## 📁 Project Structure
 
 ```
-genkid-marketing-web-app/
+birdly-marketing-web-app/
 ├── public/                      # Static assets
-│   ├── screenshots/             # App screenshots (upload, influence, Baby Room)
+│   ├── screenshots/             # App screenshots (upload, identification, saved history)
 │   ├── site.webmanifest         # PWA manifest
 │   └── robots.txt               # SEO robots file
 │
@@ -120,7 +120,7 @@ genkid-marketing-web-app/
 
    ```bash
    git clone <repository-url>
-   cd genkid-marketing-web-app
+   cd birdly-marketing-web-app
    ```
 
 2. **Install dependencies**

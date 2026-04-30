@@ -18,7 +18,7 @@ export function Features() {
             Powerful Features, Simple Experience
           </h2>
           <p className="mx-auto max-w-2xl text-xl text-gray-600">
-            Everything you need to visualize your future family, all in one beautiful app.
+            Everything you need to identify birds, learn quickly, and build your discovery history.
           </p>
         </motion.div>
 

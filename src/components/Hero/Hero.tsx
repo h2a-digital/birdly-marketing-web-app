@@ -40,19 +40,19 @@ export function Hero() {
               className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white/80 px-4 py-2 shadow-sm backdrop-blur-sm"
             >
               <span className="text-2xl">✨</span>
-              <span className="text-sm font-semibold text-gray-900">AI-Powered Baby Portraits</span>
+              <span className="text-sm font-semibold text-gray-900">AI-Powered Bird Identification</span>
             </motion.div>
 
             <h1 className="mb-6 text-5xl leading-tight font-black text-gray-900 md:text-6xl lg:text-7xl">
-              See Your
+              Identify Birds
               <br />
               <span className="bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
-                Future Baby
+                From Photos
               </span>
             </h1>
 
             <p className="mx-auto mb-8 max-w-xl text-xl font-medium text-gray-600 md:text-2xl lg:mx-0">
-              AI blends two parent photos into a lifelike baby portrait in seconds.
+              Upload or snap a bird photo and get likely species matches, facts, and insights in seconds.
             </p>
 
             <div className="mb-8 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
@@ -75,7 +75,7 @@ export function Hero() {
                     </span>
                   ))}
                 </div>
-                <span className="font-semibold text-gray-700">1M+ Generations</span>
+                <span className="font-semibold text-gray-700">Fast AI Matches</span>
               </div>
               {/* <div className="flex items-center gap-2 text-gray-700">
                 <span className="text-xl">🔒</span>
@@ -83,7 +83,7 @@ export function Hero() {
               </div> */}
               <div className="flex items-center gap-2 text-gray-700">
                 <span className="text-xl">⚡</span>
-                <span className="font-semibold">30-Second Results</span>
+                <span className="font-semibold">Seconds to Identify</span>
               </div>
             </div>
           </motion.div>
@@ -99,8 +99,8 @@ export function Hero() {
               <div className="relative rounded-[3rem] bg-gray-900 p-3 shadow-2xl">
                 <div className="aspect-[9/19] overflow-hidden rounded-[2.5rem] bg-white">
                   <Image
-                    src="/screenshots/home.PNG"
-                    alt="GenKid app preview with a generated baby portrait"
+                    src="/screenshots/generating_result.PNG"
+                    alt="Birdly app preview with bird identification results"
                     width={360}
                     height={760}
                     className="h-full w-full object-cover"

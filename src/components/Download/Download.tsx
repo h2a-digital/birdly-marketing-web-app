@@ -37,21 +37,21 @@ export function Download() {
             transition={{ type: 'spring', delay: 0.2 }}
             className="mb-8 flex justify-center gap-4 text-6xl"
           >
-            <span>👨‍👩‍👧</span>
+            <span>🕊️</span>
             <span>✨</span>
-            <span>👶</span>
+            <span>📱</span>
           </motion.div>
 
           <h2 className="mb-6 text-5xl font-black text-gray-900 md:text-6xl lg:text-7xl">
-            Ready to See
+            Ready to Identify
             <br />
             <span className="bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
-              Your Future Baby?
+              Birds Faster?
             </span>
           </h2>
 
           <p className="mx-auto mb-12 max-w-2xl text-xl font-medium text-gray-600 md:text-2xl">
-            Join over 1 million parents who&apos;ve already visualized their family&apos;s future.
+            Download Birdly and turn every bird photo into a fast, insight-rich species match.
           </p>
 
           <div className="mb-12 flex flex-col justify-center gap-4 sm:flex-row">
@@ -77,8 +77,8 @@ export function Download() {
               <span className="font-semibold">4.9/5 Rating</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-2xl">📱</span>
-              <span className="font-semibold">1M+ Downloads</span>
+              <span className="text-2xl">🌿</span>
+              <span className="font-semibold">Built for Birding</span>
             </div>
             {/* <div className="flex items-center gap-2">
               <span className="text-2xl">🔒</span>

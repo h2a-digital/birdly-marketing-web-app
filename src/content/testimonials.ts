@@ -1,23 +1,23 @@
 export const testimonials = [
   {
     quote:
-      "We were amazed by how realistic our baby portrait looked! It captured features from both of us perfectly. Can't wait to meet our little one!",
-    name: 'Sarah & Mike',
-    role: 'Expecting parents',
+      'I snapped a photo on a trail and Birdly identified it in seconds. The species facts were actually useful in the field.',
+    name: 'Maya R.',
+    role: 'Weekend birder',
     rating: 5,
   },
   {
     quote:
-      "This app is incredible! We generated portraits with different settings and saved our favorites. It's like peeking into the future!",
-    name: 'Jessica L.',
-    role: 'New mom',
+      'The history view is great. I can revisit every bird I identified and open detailed info whenever I need it.',
+    name: 'Jordan K.',
+    role: 'Backyard birdwatcher',
     rating: 5,
   },
   {
     quote:
-      'Privacy was my biggest concern, but GenKid handles everything securely. The results are stunning and the process is so easy.',
-    name: 'David & Emma',
-    role: 'Happy users',
+      'Fast matches, clean UI, and surprisingly accurate results for tricky photos. Birdly has become part of every hike.',
+    name: 'Alex T.',
+    role: 'Nature photographer',
     rating: 5,
   },
 ];

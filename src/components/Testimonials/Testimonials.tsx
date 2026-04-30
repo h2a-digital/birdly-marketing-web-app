@@ -15,10 +15,10 @@ export function Testimonials() {
         >
           <div className="mb-4 text-5xl">💝</div>
           <h2 className="mb-4 text-4xl font-black text-gray-900 md:text-5xl">
-            Loved by Future Parents
+            Loved by Birdwatchers
           </h2>
           <p className="mx-auto max-w-2xl text-xl text-gray-600">
-            Join thousands of families who&apos;ve already seen their future baby.
+            Placeholder stories from early users testing Birdly in the field.
           </p>
         </motion.div>
 

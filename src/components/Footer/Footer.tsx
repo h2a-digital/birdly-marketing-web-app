@@ -25,8 +25,8 @@ export function Footer() {
               <span className="text-xl font-bold text-gray-900">{site.app.name}</span>
             </div>
             <p className="max-w-sm text-gray-600">
-              Visualize your future family with AI-powered baby portraits. Private, secure, and
-              amazingly realistic.
+              Identify birds from photos in seconds with fast AI matching, species details, and
+              discovery history.
             </p>
           </div>
 

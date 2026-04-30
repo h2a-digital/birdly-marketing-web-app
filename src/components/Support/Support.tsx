@@ -131,12 +131,12 @@ export function Support() {
                 Legal Information
               </p>
               <div className="flex flex-wrap justify-center gap-6 text-sm">
-                <a href="#" className="font-medium text-gray-700 hover:text-black">
+                <Link href="/legal/privacy" className="font-medium text-gray-700 hover:text-black">
                   Privacy Policy
-                </a>
-                <a href="#" className="font-medium text-gray-700 hover:text-black">
+                </Link>
+                <Link href="/legal/terms" className="font-medium text-gray-700 hover:text-black">
                   Terms of Service
-                </a>
+                </Link>
               </div>
             </div>
           </div>
